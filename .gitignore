@@ -1,2 +1,8 @@
 .env
-.env
+config.py
+__pycache__/
+*.pyc
+fewshort.py
+Streaming.py
+role.py
+
